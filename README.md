@@ -2,7 +2,7 @@
 
 ### Guarded Multi-Agent RAG & Unreal Engine 5 Simulation System for Semiconductor Cleanroom Operations
 
-Project **Litho Agentic RAG** is an active, multi-agent AI system developed for **NIT Rourkela** to assist engineers, researchers, and students in semiconductor photolithography and cleanroom operations.
+Project **Litho Agentic RAG** is an active, multi-agent AI system developed for **SHARDA UNIVERSITY** to assist engineers, researchers, and students in semiconductor photolithography and cleanroom operations.
 
 The system connects a **Streamlit / LangGraph AI Brain** with **Unreal Engine 5 (UE5)**, providing voice- and text-driven technical document retrieval, cleanroom hazard and safety enforcement, hardware maintenance diagnostics, and real-time CAD geometry dispatching into 3D simulation.
 
